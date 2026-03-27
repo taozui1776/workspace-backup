@@ -1,0 +1,29 @@
+飞书应用配置检查清单
+===================
+
+请检查以下配置是否完成：
+
+□ 1. 权限管理
+   访问: https://open.feishu.cn/app/cli_a93bac42f67a1cd6/permission
+   确认有以下权限:
+   - im:message:send_as_bot
+   - im:message:readonly
+   - im:message.group_at_msg:readonly
+
+□ 2. 事件订阅
+   访问: https://open.feishu.cn/app/cli_a93bac42f67a1cd6/event
+   确认:
+   - 选择"使用长连接接收事件"
+   - 已添加事件: im.message.receive_v1
+
+□ 3. 机器人能力
+   访问: https://open.feishu.cn/app/cli_a93bac42f67a1cd6/bot
+   确认:
+   - 机器人能力开关已打开
+
+□ 4. 应用发布状态
+   访问: https://open.feishu.cn/app/cli_a93bac42f67a1cd6/version
+   确认:
+   - 版本状态为"已发布"或"已上线"
+
+请逐项检查，把未完成的项告诉我。
